@@ -54,7 +54,8 @@
 - [Yoast SEO](https://yoast.com/wordpress/plugins/seo/) - A popular WordPress plugin for on-page SEO optimization.
 - [Google Keyword Planner](https://ads.google.com/aw/keywordplanner/) - A tool for finding the right keywords to target.
 - [Moz](https://moz.com/) - An SEO platform with tools for keyword research, link building, and site audits.
-
+- [SEOService.pk](https://www.seoservice.pk/seo-tools.html) - 12 free SEO tools including audit, keyword density, word counter, meta tag and sitemap generators. Free, no sign-up.
+  
 ## Analytics
 
 - [Google Analytics](https://analytics.google.com/) - The industry standard for tracking website traffic and user behavior.
