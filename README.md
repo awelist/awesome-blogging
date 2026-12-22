@@ -46,6 +46,7 @@
 - [Evernote](https://evernote.com/) - A powerful note-taking tool for organizing blog ideas.
 - [Notion](https://www.notion.so/) - An all-in-one workspace for planning, writing, and organizing content.
 - [Canva](https://www.canva.com/) - A design tool for creating stunning graphics for blog posts and social media.
+- [Cotton](https://www.heycotton.app/for/bloggers) - A Chrome extension that finds post ideas from reader questions, gathers research with sources, and resizes images; you press Publish.
 
 ## SEO Tools
 
