@@ -69,6 +69,7 @@
 - [Buy Me a Coffee](https://www.buymeacoffee.com/) - A platform for accepting donations from your readers.
 - [Patreon](https://www.patreon.com/) - A platform for bloggers and creators to offer exclusive content to subscribers.
 - [Ezoic](https://www.ezoic.com/) - An AI-driven platform for optimizing ad placements and increasing revenue.
+- [Plandalf](https://plandalf.com/) - Checkouts you add to your own blog to sell courses, downloads, services and subscriptions through your Stripe account.
 
 ## Social Media and Marketing
 
