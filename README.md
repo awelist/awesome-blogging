@@ -74,6 +74,7 @@
 
 - [Buffer](https://buffer.com/) - A social media scheduling tool.
 - [Hootsuite](https://hootsuite.com/) - A platform for managing multiple social media accounts.
+- [Sofia](https://www.sofia-post.com/en) - Draft social captions from blog photos sent via WhatsApp and schedule posts for connected accounts.
 - [Tailwind](https://www.tailwindapp.com/) - A tool for Pinterest and Instagram marketing.
 - [Shareaholic](https://www.shareaholic.com/) - A social sharing and content analytics plugin for WordPress.
 - [Missinglettr](https://missinglettr.com/) - An automation tool that turns your blog posts into social media campaigns.
